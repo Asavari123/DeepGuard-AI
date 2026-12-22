@@ -1,0 +1,8 @@
+{
+    "model_name": "EfficientNetB0",
+    "model_version": "V2",
+    "image_size": 224,
+    "threshold": 0.8,
+    "real_label": 0,
+    "fake_label": 1
+}
