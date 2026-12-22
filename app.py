@@ -66,7 +66,7 @@ div.stButton > button:hover {
 # LOAD MODEL AND CONFIGURATION
 # --------------------------------------------------
 
-MODEL_PATH = "models/best_deepfake_model_v2.keras"
+MODEL_PATH = "models/deepguard_deployment.h5"
 CONFIG_PATH = "models/model_config.json"
 
 @st.cache_resource
